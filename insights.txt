@@ -1,0 +1,11 @@
+Business Insights – Task 4 (Joins Analysis)
+
+1. Rock category generates the highest revenue among all genres,
+   indicating strong customer preference and potential for premium offerings.
+
+2. A small number of top categories contribute a large share of total sales,
+   showing a classic Pareto (80/20) pattern in music purchases.
+
+3. Customers with no purchase history were identified using LEFT JOIN;
+   these users can be targeted with promotions and onboarding campaigns
+   to increase conversion.
